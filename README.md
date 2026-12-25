@@ -26,10 +26,13 @@ A structured, 5-day hands-on SQL practice repository simulating real-world entry
 
 ```text
 sql-interview-simulation/
-├── Day-01-Ecommerce-Retail/
-│   ├── 01_schema_and_seed.sql     # DDL + sample dataset with NULLs & duplicates
-│   └── 02_solutions.sql           # Q1–Q10 queries with logic & edge-case notes
-├── Day-02-HR-Payroll/
-│   ├── 01_schema_and_seed.sql
-│   └── 02_solutions.sql
+├── Code/
+│   ├── day1_code.sql              # Day 1 solutions (Q1–Q10)
+│   └── day2_code.sql              # Day 2 solutions (upcoming)
+├── Dataset/
+│   ├── day1.sql                   # Day 1 DDL + sample data (E-Commerce)
+│   └── day2.sql                   # Day 2 DDL + sample data (HR & Payroll)
+├── Practice_Questions/
+│   ├── day1.md                    # Day 1 unhinted business questions
+│   └── day2.md                    # Day 2 unhinted business questions
 └── README.md
